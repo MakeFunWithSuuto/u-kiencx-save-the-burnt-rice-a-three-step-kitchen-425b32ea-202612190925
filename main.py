@@ -1,8 +1,8 @@
 import os
 
 STEPS = (
-    "1. Turn off the heat; stand the pot in an inch of cold water for a minute, no stirring.",
-    "2. Scoop the top rice into a clean pot, leaving a thick layer over the scorch.",
+    "1. Heat off; stand the pot in an inch of cold water for a minute, no stirring.",
+    "2. Gently scoop the top rice into a clean pot, leaving a thick layer over the scorch.",
     "3. Lay white bread on top, cover with a dry towel under the lid for 5 minutes, then toss the bread and fluff.",
 )
 
